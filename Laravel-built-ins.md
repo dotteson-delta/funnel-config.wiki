@@ -1,8 +1,8 @@
 ### What Laravel offers specific to framework.
 
 **.blade.php (some syntax)**
-    @foreach
+    `@foreach
     do something
-    @endforeach
+    @endforeach`
 
   

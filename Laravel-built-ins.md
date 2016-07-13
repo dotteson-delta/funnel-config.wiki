@@ -1,4 +1,8 @@
 ### What Laravel offers specific to framework.
 
-**.blade.php**
-* template engine.....
+**.blade.php (some syntax)**
+*    @foreach
+     do something
+     @endforeach
+
+  

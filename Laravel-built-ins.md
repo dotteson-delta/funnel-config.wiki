@@ -5,4 +5,8 @@
         do something 
         @endforeach```
 
+**Handling data**
+* Uses REST functionality (object abstractions/interactions with working system)
+
+
   

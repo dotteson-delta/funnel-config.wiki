@@ -1,4 +1,4 @@
-# Laravel platform uses Homestead and vagrant almost identically to uscca.
+### Laravel platform uses Homestead and vagrant almost identically to uscca.
 
 **prereqs**
 -install/update composer

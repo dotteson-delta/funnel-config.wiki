@@ -4,7 +4,7 @@
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using)
 2. In terminal: ```php artisan make:migration 'what_you_are_doing' --create='name of table' ```
 **NOTE**
-* In order to configure db with homestead. The following files need to mirror the code below.
-* In **database.php** > 
+* In order to configure db with homestead. The following files need to mirror the code below.  
+In **database.php** > 
 * * sdfs
 

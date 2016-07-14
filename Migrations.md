@@ -2,7 +2,7 @@
 * In the command line ~/Sites/funnel-configurator is where you will set up your database migrations and configurations.
 
 **Steps**  
-1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```touch database/database.mysql```
+1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```touch database/database.mysql```  
 2. In terminal:   
 ```php artisan make:migration 'what_you_are_doing' --create='name of table' ```  
 **NOTE**

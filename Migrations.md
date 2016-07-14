@@ -9,6 +9,7 @@
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  
+**Eloquent framework**  
 
 
 

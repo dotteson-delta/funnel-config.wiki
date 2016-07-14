@@ -1,8 +1,7 @@
 ### Data migrations (db)
 * In the command line ~/Sites/funnel-configurator is where you will set up your database migrations and configurations.
 
-**Steps**
-
+**Steps**  
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```touch database/database.mysql```
 2. In terminal:   
 ```php artisan make:migration 'what_you_are_doing' --create='name of table' ```  
@@ -10,6 +9,7 @@
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  
+
 
 
 

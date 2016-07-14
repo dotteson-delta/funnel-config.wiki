@@ -8,5 +8,7 @@
 ```php artisan make:migration 'what_you_are_doing' --create='name of table' ```  
 **NOTE**
 In order to configure db with homestead. The following files need to match:   
-config/database.php > 'mysql' && root file /.env
+config/database.php > 'mysql' && root file /.env  
+```php artisan migrate```  
+
 

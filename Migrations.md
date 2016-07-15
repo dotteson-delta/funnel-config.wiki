@@ -9,7 +9,7 @@
 **warning**  
 ```php artisan migrate:refresh``` will 'update' your migration after making changes BUT will also delete any seeded data in that migration.
   
-**NOTE**
+**note**  
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  

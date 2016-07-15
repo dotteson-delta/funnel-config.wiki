@@ -9,6 +9,10 @@
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  
+**Deleting migrations**
+1. Delete the file from /databases/migrations/whatever_migration.php
+2. terminal: ```composer dump-autoload```
+3. Delete row from migration table in Mysql.  
 
 **Eloquent framework (MVC)**
 * in progress...

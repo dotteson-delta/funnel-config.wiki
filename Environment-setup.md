@@ -18,4 +18,8 @@ modify host (gasmask) to include: 192.168.10.10 funnel-config.local
 * cd ~/Homestead > vagrant provision (filters in changed data to include laravel site).
 * In browser: http://funnel-config.local (simple refresh to reflect changes).
 
+**Note**
+* If still unable to view pages, troubleshoot any routes/controllers. THEN you may need to update the composer.  
+```composer update```
+
 

@@ -13,6 +13,11 @@ config/database.php > 'mysql' && root file /.env
 **Eloquent framework (MVC)**
 * in progress...
 
+**Seeding**
+* Until we are able to share db's over the web, we will use seeding to have some data to work with when pulling code.
+* Commands:  
+```php artisan make:seeder UsersTableSeeder```  
+```php artisan db:seed --class=FunnelTableSeeder```  
 
 
 

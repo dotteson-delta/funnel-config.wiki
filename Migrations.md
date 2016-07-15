@@ -5,14 +5,16 @@
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```touch database/database.mysql```  
 2. In terminal:   
 ```php artisan make:migration 'what_you_are_doing' --create='name of table' ```  
+  
 **NOTE**
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  
-**Deleting migrations**
-1. Delete the file from /databases/migrations/whatever_migration.php
-2. terminal: ```composer dump-autoload```
-3. Delete row from migration table in Mysql.  
+  
+**Deleting migrations**  
+1. Delete the file from /databases/migrations/whatever_migration.php  
+2. terminal: ```composer dump-autoload```  
+3. Delete row from migration table in Mysql.    
 
 **Eloquent framework (MVC)**
 * in progress...

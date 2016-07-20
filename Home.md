@@ -10,4 +10,6 @@ Local wiki for notes on working in Laravel framework.
 * datepicker--Jacob wants specific design to match bootstrap layout.  
 * old school forms vs new school forms.  
 * use DB or use Model class? Direct query/abstraction.  
+* how close/far away from original design/layout are we going?
+* uniqid() vs GUID vs random numeric string for IDer.
 

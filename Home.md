@@ -1,3 +1,13 @@
 Local wiki for notes on working in Laravel framework.
 
-**Q's/C's/C's**
+**Q's/C's/C's**  
+* Form views incomplete  
+* Funnel > Page relationship? FunnelPageController?  
+* Login/Auth?  
+* Sharing of 'prod' db across web to remain current and consistent. MyAdmin?  
+* Ask Phil to walk through current process from start to finish-Marketing too.  
+* Consistent naming of things ASAP.  
+* datepicker--Jacob wants specific design to match bootstrap layout.  
+* old school forms vs new school forms.  
+* use DB or use Model class? Direct query/abstraction.  
+

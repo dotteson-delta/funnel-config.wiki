@@ -5,7 +5,7 @@
 -install/update php or php version
 
 **File mods**
-.bashrc and/or .zshrc to include: export PATH=~/.composer/vendor/bin:$PATH
+.bashrc and/or .zshrc to include: **export PATH=~/.composer/vendor/bin:$PATH**
 
 **Pointers/hosts**
 modify ~/.homestead/Homestead.yaml: 

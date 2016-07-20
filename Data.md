@@ -6,10 +6,10 @@
 2. In terminal:   
 ```php artisan make:migration 'what_you_are_doing' --create='name of table' ```  
 
-**warning**  
+**Warning**  
 ```php artisan migrate:refresh``` will 'update' your migration after making changes BUT will also delete any seeded data in that migration.
   
-**note**  
+**Note**  
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  

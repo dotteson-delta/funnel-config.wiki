@@ -15,7 +15,7 @@ modify ~/.homestead/Homestead.yaml:
 - modify host (gasmask) to include: **192.168.10.10 funnel-config.local** (or whatever you name it)
 
 **Initialization**
-* cd ~/Homestead > vagrant provision (filters in changed data to include laravel site).
+* cd ~/Homestead > ```vagrant provision``` (filters in changed data to include laravel site).
 * In browser: http://funnel-config.local (simple refresh to reflect changes).
 
 **Note**

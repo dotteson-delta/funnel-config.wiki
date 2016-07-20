@@ -9,4 +9,4 @@ In progress...
 
 **4.** Until further development I have created seed methods for a quick way to populate your db. See migrations page for further detail.  
 
-**5.** Work in progress: Dynamic display using seed data. Form processing. Page navigation flow.
+**5.** Work in progress: Dynamic display using seed data. Form processing. Page navigation flow. (Catching snags with DB permissions, troubleshooting in progress)

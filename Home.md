@@ -1,1 +1,1 @@
-Local wiki for notes on working in the Laravel framework.
+Local wiki for notes on working in Laravel framework.

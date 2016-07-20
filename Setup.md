@@ -12,7 +12,7 @@ modify ~/.homestead/Homestead.yaml:
 - map: funnel-config.local  
   to: /home/vagrant/Sites/funnel-configurator**/public** (laravel root runs from /public).
 
-modify host (gasmask) to include: 192.168.10.10 funnel-config.local (or whatever you name it)
+- modify host (gasmask) to include: 192.168.10.10 funnel-config.local (or whatever you name it)
 
 **Initialization**
 * cd ~/Homestead > vagrant provision (filters in changed data to include laravel site).

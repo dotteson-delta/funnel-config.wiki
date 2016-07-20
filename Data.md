@@ -28,8 +28,8 @@ config/database.php > 'mysql' && root file /.env
 ```php artisan make:seeder UsersTableSeeder```  
 ```php artisan db:seed --class=FunnelTableSeeder```  
 
-**Relationships**
-**hasMany (keyword)-- referencing Model classes**
+**Relationships**  
+* hasMany (keyword)-- referencing Model classes
 
 
 

@@ -13,6 +13,9 @@
 In order to configure db with homestead. The following files need to match:   
 config/database.php > 'mysql' && root file /.env  
 ```php artisan migrate``` (to complete migration--will reflect in db)  
+
+**Connection troubleshooting**  
+* in progress
   
 **Deleting migrations**  
 1. Delete the file from /databases/migrations/whatever_migration.php  

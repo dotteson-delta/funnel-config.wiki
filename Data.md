@@ -4,6 +4,8 @@
 **DB connections**
 * The situation:   
 When doing migration/seeding commands from the terminal; in order to gain connection to the db the ```'host'``` field should be set to ```127.0.0.1``` in **/config/database.php** under ```'mysql'```. HOWEVER when interacting with the db from within the application, ```host``` should be set to ```localhost```.
+* Current solution:  
+Keep ```host``` as ```localhost``` and when running db commands in the terminal first ssh into vagrant. Need to run commands in VM ```vagrant ssh```.
 
 **Steps**  
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```php artisan touch database/database.mysql```  

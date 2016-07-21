@@ -5,7 +5,7 @@
         ```@foreach  
         do something   
         @endforeach```  
-* ```compact();``` (php function) used frequently in Controllers when rendering views with certain values/data - creates an array of variable and their values.
+* ```compact();``` (php function) used frequently in Controllers when rendering views with certain data - creates an array of variable and their values.
 
 **Handling data**
 * Uses REST functionality (object abstractions/interactions with working system)

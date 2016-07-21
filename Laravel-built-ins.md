@@ -1,4 +1,4 @@
-# What Laravel offers specific to framework.
+**What Laravel offers specific to framework.**
 
 * frequently used synatx
   in blade.php...     

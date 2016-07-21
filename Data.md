@@ -1,6 +1,9 @@
 ### Data migrations (db)
 * In the command line ~/Sites/funnel-configurator is the location where data handling will take place.
 
+**DB connections**
+* The situation: when doing migration/seeding commands from the terminal; in order to gain connection to the database the ```'host'``` field should be set to ```127.0.0.1``` in /config/database.php under ```'mysql'```.
+
 **Steps**  
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```php artisan touch database/database.mysql```  
 2. In terminal:   

@@ -9,11 +9,12 @@ Local wiki for notes on working in Laravel framework.
 * Consistent naming of things ASAP.  
 * datepicker--Jacob wants specific design to match bootstrap layout.  
 * old school forms vs new school forms.  
-* use DB or use Model class? Direct query/abstraction.  
+* use DB or use Model class? Direct query vs .abstraction.  
 * how close/far away from original design/layout are we going?
 * uniqid() vs GUID vs random numeric string for IDer.  
 
 **Misc Notes**
-* Obfuscated URL-- use uniqid(); which is globally unique identifier. If using php built in function we will never have worry of repeating ID's. Will be 13 characters long with mix of letters and numbers.
+* Obfuscated URL-- use uniqid(); which is globally unique identifier. If using php built in function we will never have worry of repeating ID's. Will be 13 characters alphanumeric.  
+* Repeating fields-- be able to handle multiple added fields in 'funnel flow'. 
 
 

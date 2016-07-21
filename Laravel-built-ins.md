@@ -16,5 +16,10 @@
 * Views > /App/resources/views/something.blade.php
 * Controllers > /App/Http/Controllers/controllerclass.php
 
+**Suggested file creation (terminal)**
+* ```php artisan make:controller <ControllerName>```  
+* ```php artisan make:model ```<ModelName>```  
+* ```php artisan make:view ```<ViewName>```
+
 
   

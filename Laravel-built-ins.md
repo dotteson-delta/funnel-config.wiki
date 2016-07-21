@@ -1,7 +1,9 @@
 ### What Laravel offers specific to framework.
 
-**.blade.php (some syntax)**
-*      ```@foreach  
+.blade.php (some syntax)
+* frequently used synatx
+  in blade.php...     
+        ```@foreach  
         do something   
         @endforeach```  
 * ```compact();``` (php function) used frequently in Controllers when rendering views with certain values/data - creates an array of variable and their values.

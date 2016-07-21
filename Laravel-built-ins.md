@@ -1,6 +1,5 @@
-### What Laravel offers specific to framework.
+## What Laravel offers specific to framework.
 
-.blade.php (some syntax)
 * frequently used synatx
   in blade.php...     
         ```@foreach  

@@ -18,8 +18,8 @@
 
 **Suggested file creation (terminal)**
 * ```php artisan make:controller <ControllerName>```  
-* ```php artisan make:model ```<ModelName>```  
-* ```php artisan make:view ```<ViewName>```
+* ```php artisan make:model <ModelName>```  
+* ```php artisan make:view <ViewName>```
 
 
   

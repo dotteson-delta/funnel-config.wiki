@@ -1,4 +1,4 @@
-### Data migrations (db)
+**Data migrations (db)**
 * In the command line ~/Sites/funnel-configurator is the location where data handling will take place.
 
 **DB connections**

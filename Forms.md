@@ -1,9 +1,13 @@
-Laravel 5 offers short cuts and snippets for creating forms. I suggest we use them.
+For Laravel 5.1 I got it to work by
 
-**Prereq:**
-* In composer.json add to the require:  
-```"laravelcollective/html": "~5.1"```
-* running "composer update"  
-* In app.php providers:
-```Collective/Html/HtmlServiceProvider```
+in composer.json add to the require:
+"laravelcollective/html": "~5.1"
 
+running "composer update" and then "composer dump-autoload" on cli
+
+in app.php providers:
+Collective\Html\HtmlServiceProvider::class,
+
+and in the aliases :
+'Form' => Collective\Html\FormFacade::class,
+'Html' => Collective\Html\HtmlFacade::class,

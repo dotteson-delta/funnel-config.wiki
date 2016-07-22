@@ -7,6 +7,3 @@ Laravel 5 offers short cuts and snippets for creating forms. I suggest we use th
 * In app.php providers:
 ```Collective\Html\HtmlServiceProvider::class,```
 ```"Collective\Html\HtmlServiceProvider::class,"```  
-* In the aliases:
-```'Form' => Collective\Html\FormFacade::class,  
-'Html' => Collective\Html\HtmlFacade::class,```

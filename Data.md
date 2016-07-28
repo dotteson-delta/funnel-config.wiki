@@ -7,6 +7,11 @@ When interacting with the database from within the application vs terminal the p
 within app: `port => 3306`  
 within terminal: `port => 33060`
 
+**Timestamps**
+1. First check that $timestamps is set to `true` OR not set to `false`.
+2. Must also be declared when using a migration or they will not be displayed.
+3. When 'creating' or 'updating' a table from application if timestamps() is declared then it should produce the data to the table.
+
 **Steps**  
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```php artisan touch database/database.mysql```  
 2. In terminal:   

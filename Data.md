@@ -3,10 +3,9 @@
 
 **DB connections**
 * The situation:   
-When interacting with the database from within the application vs terminal the port number needs to be altered when switching between the two.  
+When interacting with the database from within the application vs terminal the port number needs to be altered when switching between the two. **config/database.php**  
 within app: `port => 3306`  
 within terminal: `port => 33060`
-
 
 **Steps**  
 1. If not already created, dedicate a file in /database to database.mysql(or whatever db struct you are using) terminal: ```php artisan touch database/database.mysql```  
